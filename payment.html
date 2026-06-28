@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/payment.css" />
+    <title>Quran Teaching Kulliya - Payment Methods</title>
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="navigation-wrapper">
+        <div class="center-column">
+            <div class="webpages">
+                <div class="links-wrapper">
+                    <div class="nav-link">
+                        <a href="index.html">Home</a>
+                    </div> 
+
+                    <div class="nav-link">
+                        <a href="about.html">About</a>
+                    </div>
+
+                    <div class="nav-link">
+                        <a href= "courses.html">Courses</a>
+                    </div>
+                    
+                    <div class="nav-link">
+                        <a href="payment.html">Payment</a>
+                    </div>
+
+                    <div class="nav-link">
+                        <a href= "lectures.html">Lectures</a>
+                    </div>
+
+                    <div class="nav-link">
+                        <a href="live.html">Live Class</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="logo">
+            <img src="images/logo/logo-dark-blue.jpg" alt="Logo" width="216px">
+        </div>
+    </div>
+    <div class="heading-wrapper">
+        <h1>Payment Methods</h1> 
+    </div>
+<!-- Payment Section -->
+    <section class="payment-section">
+        <div class="payment-methods">
+            <label class="payment-method">
+                <input type="radio" name="payment" value="credit" onchange="showPaymentDetails('credit')" >
+                <span style="font-size: 2em;">💳</span>
+                <h3>Credit Card</h3>
+            </label>
+            <label class="payment-method">
+                <input type="radio" name="payment" value="paypal" onchange="showPaymentDetails('paypal')" >
+                <span style="font-size: 2em;">🅿️</span>
+                <h3>PayPal</h3>
+            </label>
+            <label class="payment-method">
+                    <input type="radio" name="payment" value="bank" onchange="showPaymentDetails('bank')" >
+                <span style="font-size: 2em;">🏦</span>
+                <h3>Bank Transfer</h3>
+            </label>
+        </div>
+        
+        <!-- Credit Card Payment Details -->
+        <div id="credit" class="payment-details">
+            <h3>Credit Card Information</h3>
+            <input type="text" placeholder="Cardholder Name" required />
+            <input type="text" placeholder="Card Number (16 digits)" required />
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                <input type="text" placeholder="MM/YY" required >
+                <input type="text" placeholder="CVV" required >
+            </div>
+            <button class="submit-payment" onclick="completePayment()">Pay Now</button>
+        </div>
+        
+        <!-- PayPal Payment Details -->
+        <div id="paypal" class="payment-details">
+            <h3>PayPal Payment</h3>
+            <input type="email" placeholder="PayPal Email Address" required >
+            <p style="color: #666; margin-bottom: 15px;">You will be redirected to PayPal to complete your payment securely.</p>
+            <button class="submit-payment" onclick="continueToPayPal()">Continue to PayPal</button>
+        </div>
+        
+        <!-- Bank Transfer Payment Details -->
+        <div id="bank" class="payment-details">
+            <h3>Bank Transfer Details</h3>
+            <p style="color: #666; margin-bottom: 15px;"><strong>Bank Name:</strong> Global Islamic Bank</p>
+            <p style="color: #666; margin-bottom: 15px;"><strong>Account Holder:</strong> Quran Teaching Kulliya</p>
+            <p style="color: #666; margin-bottom: 15px;"><strong>Account Number:</strong> 1234567890</p>
+            <p style="color: #666; margin-bottom: 15px;"><strong>Routing Number:</strong> 021000021</p>
+            <input type="text" placeholder="Enter your transaction reference" required >
+            <button class="submit-payment" onclick="confirmTransfer()">Confirm Transfer</button>
+        </div>
+    </section>
+    <div class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <img src="images/logo/logo-dark-blue.jpg" alt="Quran Teaching Kulliya">
+                <p>Online Quran learning with tajweed, translation, tafseer, and personalised guidance for every student.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Explore</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="payment.html">Payment</a>
+                    <a href="lectures.html">Lectures</a>
+                    <a href="live.html">Live Class</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <p>info@quranteachingkulliya.com</p>
+                    <p>+92 300 0000000</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Quran Teaching Kulliya | All rights reserved</p>
+        </div>
+    </div>
+</body>
+</html>

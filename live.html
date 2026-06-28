@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/live.css" />
+    <title>QURAN TEACHING KULLIYA - Live Class</title>
+
+</head>
+<body>
+    <div class="navigation-wrapper">
+        <div class="center-column">
+            <div class="webpages">
+                <div class="links-wrapper">
+                    <div class="nav-link">
+                        <a href="index.html">Home</a>
+                    </div> 
+
+                    <div class="nav-link">
+                        <a href="about.html">About</a>
+                    </div>
+
+                    <div class="nav-link">
+                        <a href= "courses.html">Courses</a>
+                    </div>
+                    
+                    <div class="nav-link">
+                        <a href="payment.html">Payment</a>
+                    </div>
+
+                    <div class="nav-link">
+                        <a href= "lectures.html">Lectures</a>
+                    </div>
+
+                    <div class="nav-link">
+                        <a href="live.html">Live Class</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="logo">
+            <img src="images/logo/logo-dark-blue.jpg" alt="Logo" width="216px">
+        </div>
+    </div>
+    <section class="card">
+        <h1>Live Class</h1>
+        <p>Enter your details and select your course to get the  link for Google Meet.</p>
+
+        <form id="waitingRoomForm">
+        <label for="name">Full Name</label>
+        <input id="name" type="text" placeholder="Your name" required />
+
+        <label for="email">Email Address</label>
+        <input id="email" type="email" placeholder="you@example.com" required />
+
+        <label for="course">Course</label>
+        <select id="course" required>
+            <option value="">Select your course</option>
+            <option value="basic">Basic Level</option>
+            <option value="intermediate">Intermediate Level</option>
+            <option value="advanced">Advanced Level</option>
+        </select>
+
+        <label for="platform">Platform</label>
+        <select id="platform" required>
+            <option value="meet">Google Meet</option>
+        </select>
+
+        <button type="submit">Get Class Session Link</button>
+        </form>
+
+        <div id="result" class="result" style="display:none;"></div>
+        <p class="note">Please use the correct email and course to join your class session.</p>
+    </section>
+    <script src="script.js"></script>
+    <div class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <img src="images/logo/logo-dark-blue.jpg" alt="Quran Teaching Kulliya">
+                <p>Online Quran learning with tajweed, translation, tafseer, and personalised guidance for every student.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Explore</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="payment.html">Payment</a>
+                    <a href="lectures.html">Lectures</a>
+                    <a href="live.html">Live Class</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <p>info@quranteachingkulliya.com</p>
+                    <p>+92 300 0000000</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Quran Teaching Kulliya | All rights reserved</p>
+        </div>
+    </div>
+</body>
+</html>

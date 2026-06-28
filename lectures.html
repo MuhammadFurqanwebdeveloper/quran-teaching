@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/lectures.css" />
+    <title>QURAN TEACHING KULLIYA - Lectures</title>
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="navigation-wrapper">
+        <div class="center-column">
+            <div class="webpages">
+                <div class="links-wrapper">
+                    <div class="nav-link">
+                        <a href="index.html">Home</a>
+                    </div> 
+
+                    <div class="nav-link">
+                        <a href="about.html">About</a>
+                    </div>
+
+                    <div class="nav-link">
+                        <a href= "courses.html">Courses</a>
+                    </div>
+                    
+                    <div class="nav-link">
+                        <a href="payment.html">Payment</a>
+                    </div>
+
+                    <div class="nav-link">
+                        <a href= "lectures.html">Lectures</a>
+                    </div>
+
+                    <div class="nav-link">
+                        <a href="live.html">Live Class</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="logo">
+            <img src="images/logo/logo-dark-blue.jpg" alt="Logo" width="216px">
+        </div>
+    </div>
+    <div class="heading-wrapper">
+        <h1>Our Lectures</h1> 
+    </div>
+    
+    <div class="lectures-container">
+        <div class="center-column">
+            <div class="lectures-section">
+                <h2>Browse Lectures by Course</h2>
+                <div class="course-filter">
+                    <label for="filterCourse">Filter by Course:</label>
+                    <select id="filterCourse" name="filterCourse">
+                        <option value="">All Courses</option>
+                        <option value="quran-basics">Quran Basics</option>
+                        <option value="tajweed">Tajweed</option>
+                        <option value="islamic-studies">Islamic Studies</option>
+                        <option value="arabic-language">Arabic Language</option>
+                    </select>
+                </div>
+                <div class="lectures-grid" id="lecturesGrid">
+                    <div class="lecture-card" data-course="quran-basics">
+                        <h3>Quran Basics</h3>
+                        <p>Foundational lectures on Quranic recitation and understanding.</p>
+                        <a href="#" class="view-btn">View Lectures</a>
+                    </div>
+                    <div class="lecture-card" data-course="tajweed">
+                        <h3>Tajweed</h3>
+                        <p>In-depth courses on proper Quranic pronunciation rules.</p>
+                        <a href="#" class="view-btn">View Lectures</a>
+                    </div>
+                    <div class="lecture-card" data-course="islamic-studies">
+                        <h3>Islamic Studies</h3>
+                        <p>Comprehensive lectures on Islamic knowledge and teachings.</p>
+                        <a href="#" class="view-btn">View Lectures</a>
+                    </div>
+                    <div class="lecture-card" data-course="arabic-language">
+                        <h3>Arabic Language</h3>
+                        <p>Learn Arabic language fundamentals for better Quranic understanding.</p>
+                        <a href="#" class="view-btn">View Lectures</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <img src="images/logo/logo-dark-blue.jpg" alt="Quran Teaching Kulliya">
+                <p>Online Quran learning with tajweed, translation, tafseer, and personalised guidance for every student.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Explore</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="payment.html">Payment</a>
+                    <a href="lectures.html">Lectures</a>
+                    <a href="live.html">Live Class</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <p>info@quranteachingkulliya.com</p>
+                    <p>+92 300 0000000</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Quran Teaching Kulliya | All rights reserved</p>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterCourse = document.getElementById('filterCourse');
+            const lectureCards = document.querySelectorAll('.lecture-card[data-course]');
+            
+            filterCourse.addEventListener('change', function() {
+                const selectedCourse = this.value;
+                
+                lectureCards.forEach(card => {
+                    if (selectedCourse === '' || card.dataset.course === selectedCourse) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const lectureForm = document.getElementById('lectureForm');
+            const courseSelect = document.getElementById('course');
+            
+            if (lectureForm) {
+                lectureForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const fullname = document.getElementById('fullname').value;
+                    const email = document.getElementById('email').value;
+                    const course = courseSelect.value;
+                    
+                    console.log('Registration:', {fullname, email, course});
+                    alert(`Thank you ${fullname}! You've registered for ${course}`);
+                    lectureForm.reset();
+                });
+            }
+        });
+    </script>
+    <!-- <script>
+window.onload = function () {
+
+    if (localStorage.getItem("paid") !== "true") {
+        alert("You need to go to the Payment Page to select a payment method.");
+        window.location.href = "payment.html";
+    } else {
+        alert("You need to go to the Live Class Page to have the details for the live session.");
+    }
+
+};
+</script> -->
+</body>
+</html>

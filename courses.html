@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/courses.css" />
+    <link rel="stylesheet" href="styles/common.css" />
+
+    <style>
+        body.locked .main-content {
+            pointer-events: none;
+            opacity: 0.5;
+        }
+        body.locked .main-content * {
+            user-select: none;
+        }
+
+    </style>
+    <title>Quran Teaching Kulliya - Courses</title>
+</head>
+<body>
+    <div class="navigation-wrapper">
+        <div class="center-column">
+            <div class="webpages">
+                <div class="links-wrapper">
+                    <div class="nav-link">
+                        <a href="index.html">Home</a>
+                    </div> 
+
+                    <div class="nav-link">
+                        <a href="about.html">About</a>
+                    </div>
+
+                    <div class="nav-link">
+                        <a href= "courses.html">Courses</a>
+                    </div>
+
+                    <div class="nav-link">
+                        <a href="payment.html">Payment</a>
+                    </div>
+                    
+                    <div class="nav-link">
+                        <a href= "lectures.html">Lectures</a>
+                    </div>
+
+                    <div class="nav-link">
+                        <a href="live.html">Live Class</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="logo">
+            <img src="images/logo/logo-dark-blue.jpg" alt="Logo" width="216px">
+        </div>
+    </div>
+    <div class="container">
+        <div class="main-content">
+            <!-- Courses Section -->
+            <section class="courses-section">
+                <h2>Our Courses</h2>
+                <div class="courses-grid">
+                    <!-- Course 1 -->
+                    <div class="course-card">
+                        <div class="course-header">
+                            <h3>Basic Level</h3> 
+                        </div>
+                        <div class="course-body">
+                            <p class="course-description">Perfect for beginners. Learn the fundamentals of Quranic Arabic, proper pronunciation, and basic Tajweed rules.</p>
+                            <div class="course-price">$49.99</div>
+                            <ul class="course-features">
+                                <li>8 weeks duration</li>
+                                <li>12 hours of content</li>
+                                <li>Live sessions twice weekly</li>
+                                <li>Certificate of completion</li>
+                            </ul>
+                            <a class="enroll-button" href="sign-in.html" onclick="localStorage.setItem('course','Basic Level')">Enroll Now</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 2 -->
+                    <div class="course-card">
+                        <div class="course-header">
+                            <h3>Intermediate Level</h3>
+                        </div>
+                        <div class="course-body">
+                            <p class="course-description">Build on your foundation. Master advanced Tajweed, recitation techniques, and understand Quranic meanings.</p>
+                            <div class="course-price">$79.99</div>
+                            <ul class="course-features">
+                                <li>12 weeks duration</li>
+                                <li>24 hours of content</li>
+                                <li>Live sessions three times weekly</li>
+                                <li>One-on-one feedback</li>
+                                <li>Certificate of completion</li>
+                            </ul>
+                            <a class="enroll-button" href="payment.html" onclick="localStorage.setItem('course','Intermediate Level')">Enroll Now</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Course 3 -->
+                    <div class="course-card">
+                        <div class="course-header">
+                            <h3>Advanced Level</h3>
+                        </div>
+                        <div class="course-body">
+                            <p class="course-description">Expert level training. Achieve fluency, memorization techniques, and deep understanding of Quranic sciences.</p>
+                            <div class="course-price">$129.99</div>
+                            <ul class="course-features">
+                                <li>16 weeks duration</li>
+                                <li>40 hours of content</li>
+                                <li>Live sessions four times weekly</li>
+                                <li>Personal mentor support</li>
+                                <li>Hifz program assistance</li>
+                                <li>Certificate of completion</li>
+                            </ul>
+                            <a class="enroll-button" href="payment.html" onclick="localStorage.setItem('course','Advanced Level')">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <img src="images/logo/logo-dark-blue.jpg" alt="Quran Teaching Kulliya">
+                <p>Online Quran learning with tajweed, translation, tafseer, and personalised guidance for every student.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Explore</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="courses.html">Courses</a>
+                    <a href="payment.html">Payment</a>
+                    <a href="lectures.html">Lectures</a>
+                    <a href="live.html">Live Class</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <p>info@quranteachingkulliya.com</p>
+                    <p>+92 300 0000000</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Quran Teaching Kulliya | All rights reserved</p>
+        </div>
+    </div>
+        <script src="script.js"></script>
+</html>
